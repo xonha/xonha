@@ -10,7 +10,7 @@
 - 🧰 **Currently building:** [PLUNZ](https://github.com/plu-nz), a toolbox of small, independent apps built with SolidJS, Hono and Go.
 - 🏠 **Homelab:** a Bazzite server running rootless Podman Quadlets (Immich, Jellyfin, a remote dev container and more), exposed through Tailscale and Cloudflare Tunnel, with its own health monitoring.
 - 🐧 **Desktop:** Arch with [Omarchy](https://omarchy.org) and Hyprland, extended with custom Quickshell plugins for calendar, notifications, voice input and more. Everything lives in my [dotfiles](https://github.com/xonha/dotfiles), including the skills I share across AI coding agents.
-- ⌨️ **Fun fact:** I design and flash my own split keyboards. [Scoot](https://github.com/xonha/scoot) is a 36-key split whose right half is also a desk mouse.
+- ⌨️ **Fun fact:** I flash and tweak my own split keyboards, and I'm planning [Scoot](https://github.com/xonha/scoot), a 36-key split whose right half would double as a desk mouse.
 - 🎵 I maintain [my own build of Metrolist](https://github.com/xonha/metrolist) with Arch packages and Omarchy integration.
 
 <br/>
@@ -46,8 +46,8 @@
 | Project | What it is |
 | --- | --- |
 | [**dotfiles**](https://github.com/xonha/dotfiles) | Omarchy desktop, Bazzite home server and AI agent setup, applied with mise. |
-| [**scoot**](https://github.com/xonha/scoot) | 36-key wired split keyboard whose right half is also a desk mouse. |
-| [**corne-mouse-zmk**](https://github.com/xonha/corne-mouse-zmk) | ZMK config that turns a Corne v2 into the Scoot prototype. |
+| [**scoot**](https://github.com/xonha/scoot) | In planning: a 36-key wired split keyboard whose right half would double as a desk mouse. |
+| [**corne-mouse-zmk**](https://github.com/xonha/corne-mouse-zmk) | ZMK config exploring the Scoot desk-mouse idea on a Corne v2. |
 | [**FastHTMX**](https://github.com/xonha/FastHTMX) | HTMX request/response headers and an HTML router for FastAPI, on [PyPI](https://pypi.org/project/fasthtmx/). |
 | [**PLUNZ**](https://github.com/plu-nz) | A toolbox of small, independent apps at [plu.nz](https://plu.nz). |
 
