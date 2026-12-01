@@ -23,7 +23,6 @@
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SolidJS](https://img.shields.io/badge/-SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white)
 ![Hono](https://img.shields.io/badge/-Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
-![HTMX](https://img.shields.io/badge/-HTMX-3366CC?style=for-the-badge&logo=htmx&logoColor=white)
 <br/>
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge)
 ![SST](https://img.shields.io/badge/-SST-E27152?style=for-the-badge&logo=sst&logoColor=white)
