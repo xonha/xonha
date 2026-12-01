@@ -47,7 +47,6 @@
 | --- | --- |
 | [**dotfiles**](https://github.com/xonha/dotfiles) | Omarchy desktop, Bazzite home server and AI agent setup, applied with mise. |
 | [**scoot**](https://github.com/xonha/scoot) | In planning: a 36-key wired split keyboard whose right half would double as a desk mouse. |
-| [**corne-mouse-zmk**](https://github.com/xonha/corne-mouse-zmk) | ZMK config exploring the Scoot desk-mouse idea on a Corne v2. |
 | [**PLUNZ**](https://github.com/plu-nz) | A toolbox of small, independent apps at [plu.nz](https://plu.nz). |
 
 <br/>
